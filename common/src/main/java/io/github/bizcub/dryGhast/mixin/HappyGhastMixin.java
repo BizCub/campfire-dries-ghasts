@@ -37,6 +37,7 @@ public abstract class HappyGhastMixin {
         }
 
         BlockPos pos = ghast.blockPosition();
+        ghast.dropLeash();
         ghast.discard();
         if (level.getBlockState(pos).canBeReplaced()) {
             level.setBlock(pos, Blocks.DRIED_GHAST.defaultBlockState()
