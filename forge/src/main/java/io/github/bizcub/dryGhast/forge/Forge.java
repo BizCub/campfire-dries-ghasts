@@ -1,4 +1,4 @@
-package io.github.bizcub.dryGhast.platform;
+package io.github.bizcub.dryGhast.forge;
 
 import io.github.bizcub.dryGhast.DryGhast;
 import net.minecraftforge.fml.common.Mod;
